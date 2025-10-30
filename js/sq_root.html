@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Square Root Calculator</title>
+</head>
+
+<body>
+    <h2>Square Root Calculator</h2>
+    <button onclick="calculateSquareRoot()">Enter a number</button>
+    <p id="result"></p>
+    <script>
+        function calculateSquareRoot() {
+            let num = prompt("Enter a number to find its square root:");
+            if (num !== null) {
+                num = Number(num);
+                if (!isNaN(num) && num >= 0) {
+                    let sqrt = Math.sqrt(num);
+                    document.getElementById('result').textContent = `The square root of ${num} is ${sqrt}`;
+                    console.log(`Square root of ${num}: ${sqrt}`);
+                } else {
+                    document.getElementById('result').textContent = "Please enter a valid non-negative number.";
+                }
+            }
+        }
+    </script>
+</body>
+
+</html>

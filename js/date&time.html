@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display Date and Time</title>
+</head>
+
+<body>
+    <h2>Current Date and Time</h2>
+    <!-- Display Date and Time -->
+    <p id="date-time"></p>
+    <!-- Button to update the date and time -->
+    <button onclick="displayDateTime()">Get Current Date and Time</button>
+    <script>
+        function displayDateTime() {
+            // Create a new Date object to get the current date and time
+            let currentDateTime = new Date();
+            // Get the current date and time in a readable format
+            let dateString = currentDateTime.toLocaleString(); // Automatically formats as date and time
+            // Display the date and time in the HTML element with id 'date-time'
+            document.getElementById('date-time').textContent = `Current Date and Time: ${dateString}`;
+        }
+        // Display the date and time immediately when the page loads
+        window.onload = displayDateTime;
+    </script>
+</body>
+
+</html>

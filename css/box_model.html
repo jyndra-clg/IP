@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>CSS3 Box Model Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .box {
+            width: 200px;
+            height: 100px;
+            margin: 30px;
+            /* Outside spacing */
+            padding: 20px;
+            /* Inside spacing */
+            border: 5px solid blue;
+            /* Border around content */
+            background-color: lightyellow;
+        }
+
+        .explain {
+            max-width: 600px;
+            padding: 10px;
+            background: #f9f9f9;
+            border: 1px dashed gray;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>CSS3 Box Model Example</h2>
+    <div class="box">
+        Content Area
+    </div>
+    <div class="explain">
+        <p><strong>Box Model Parts:</strong></p>
+        <ul>
+            <li><b>Content</b> – The text, image, or element inside the box.</li>
+            <li><b>Padding</b> – Space between the content and border.</li>
+            <li><b>Border</b> – Wraps the padding and content.</li>
+            <li><b>Margin</b> – Space outside the border, separating from other elements.</li>
+        </ul>
+    </div>
+</body>
+
+</html>
